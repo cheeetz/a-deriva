@@ -9,7 +9,26 @@
     {
       "edicao": 1,
       "mes": "2026-11",
-      "celestial": "bobo"
+      "celestial": "bobo",
+      "podio": [
+        {
+          "nome": "Opi.pM",
+          "pontos": 347503
+        },
+        {
+          "nome": "Codeplay",
+          "pontos": 142730
+        },
+        {
+          "nome": "Zocratto",
+          "pontos": 120329
+        }
+      ]
+    },
+    {
+      "edicao": 2,
+      "mes": "2026-12",
+      "celestial": "caveira"
     }
   ],
   "desclassificados": [

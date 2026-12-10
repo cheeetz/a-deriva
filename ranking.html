@@ -118,7 +118,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
        — só não fica atualizada. -->
   <section>
     <div class="caixa situacao">
-      <p class="rotulo" id="edicao">1ª edição · Chapéu de bobo da corte</p>
+      <p class="rotulo" id="edicao">2ª edição · Boi-bumbá</p>
       <p class="versao" id="estado">O placar do mês</p>
       <p class="quando" id="detalhe">Atualiza umas três vezes por dia.</p>
     </div>
@@ -130,15 +130,15 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
     próprio preço no Mercado.</p>
     <div class="podio">
       <figure class="lugar segundo">
-        <div class="peca celestial"><img class="foto-usado" src="steam/bobo-usado.png" alt="Chapéu de bobo da corte usado" width="100" height="100"><span class="grau">Usado</span></div>
+        <div class="peca celestial"><img class="foto-usado" src="steam/caveira-usado.png" alt="Boi-bumbá usado" width="100" height="100"><span class="grau">Usado</span></div>
         <div class="degrau">2º</div>
       </figure>
       <figure class="lugar primeiro">
-        <div class="peca celestial"><img class="foto-novo" src="steam/bobo.png" alt="Chapéu de bobo da corte novo" width="200" height="200"><span class="nome nome-chapeu">Chapéu de bobo da corte</span><span class="grau">Novo</span></div>
+        <div class="peca celestial"><img class="foto-novo" src="steam/caveira.png" alt="Boi-bumbá novo" width="200" height="200"><span class="nome nome-chapeu">Boi-bumbá</span><span class="grau">Novo</span></div>
         <div class="degrau">1º</div>
       </figure>
       <figure class="lugar terceiro">
-        <div class="peca celestial"><img class="foto-rasgado" src="steam/bobo-rasgado.png" alt="Chapéu de bobo da corte rasgado" width="100" height="100"><span class="grau">Rasgado</span></div>
+        <div class="peca celestial"><img class="foto-rasgado" src="steam/caveira-rasgado.png" alt="Boi-bumbá rasgado" width="100" height="100"><span class="grau">Rasgado</span></div>
         <div class="degrau">3º</div>
       </figure>
     </div>
@@ -159,6 +159,26 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
       </table>
     </div>
     <p class="rodape-placar" id="atualizado">Atualiza umas três vezes por dia.</p>
+  </section>
+
+  <!-- OS CAMPEÕES: um bloco por edição fechada, o mais novo em cima. Escrito à mão quando o
+       prêmio sai (ferramentas/steam/entrega_premio_mes.py no repo do jogo), com o mesmo pódio
+       que fica registrado no campeonato.json. -->
+  <section aria-labelledby="t-campeoes">
+    <h2 id="t-campeoes">Os campeões</h2>
+    <div class="rolagem">
+      <table class="placar">
+        <caption>1ª edição · novembro de 2026</caption>
+        <thead>
+          <tr><th class="num">#</th><th>Pescador</th><th>Prêmio</th><th class="num">Pontos</th></tr>
+        </thead>
+        <tbody>
+          <tr class="p1"><td class="num pos">1º</td><td>Opi.pM</td><td class="lance">Chapéu de bobo da corte novo</td><td class="num total">347.503</td></tr>
+          <tr class="p2"><td class="num pos">2º</td><td>Codeplay</td><td class="lance">Chapéu de bobo da corte usado</td><td class="num total">142.730</td></tr>
+          <tr class="p3"><td class="num pos">3º</td><td>Zocratto</td><td class="lance">Chapéu de bobo da corte rasgado</td><td class="num total">120.329</td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <!-- A REGRA DE PONTOS — proposta de 11/09/2026, a pedido do Jean ("por pontos, só celestial
@@ -266,7 +286,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
       <div class="cartao">
         <h3>Um celestial por edição</h3>
         <p>Cada mês vale um dos dois celestiais — o Chapéu de bobo da corte ou o Boi-bumbá. A
-        primeira edição vale o Bobo.</p>
+        primeira edição valeu o Bobo; a de dezembro vale o Boi-bumbá.</p>
       </div>
       <div class="cartao largo">
         <h3>O mapa do dia vale em dobro</h3>
