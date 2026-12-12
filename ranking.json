@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-12T03:19:26Z",
+  "atualizado": "2026-12-12T19:34:31Z",
   "entradas": [
     {
       "nome": "Opi.pM",
@@ -22,7 +22,7 @@
     },
     {
       "nome": "Gabirutz",
-      "pontos": 8010,
+      "pontos": 9600,
       "avatar": "https://avatars.fastly.steamstatic.com/9c26e2311016064c4e183610eaebca10e6c0acf1_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -63,13 +63,13 @@
     },
     {
       "nome": "Knoll",
-      "pontos": 800,
+      "pontos": 2000,
       "avatar": "https://avatars.fastly.steamstatic.com/fb8ebed00de747d52994671150a6783d62bcda42_medium.jpg",
       "melhor": {
         "raridade": "lendario",
-        "estrela": "prata",
-        "cm": 114.3,
-        "pontos": 160,
+        "estrela": "platina",
+        "cm": 148.7,
+        "pontos": 400,
         "versao": 2,
         "hora": true
       }
