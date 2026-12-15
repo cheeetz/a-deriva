@@ -4,11 +4,11 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-14T15:35:33Z",
+  "atualizado": "2026-12-15T12:38:27Z",
   "entradas": [
     {
       "nome": "Gabirutz",
-      "pontos": 17785,
+      "pontos": 20835,
       "avatar": "https://avatars.fastly.steamstatic.com/9c26e2311016064c4e183610eaebca10e6c0acf1_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -21,7 +21,7 @@
     },
     {
       "nome": "Opi.pM",
-      "pontos": 10128,
+      "pontos": 11248,
       "avatar": "https://avatars.fastly.steamstatic.com/5ebd313a38bf19931e4d81b4cde0a72ea2347e73_medium.jpg",
       "melhor": {
         "raridade": "lendario",
