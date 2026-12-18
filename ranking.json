@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-16T23:59:37Z",
+  "atualizado": "2026-12-18T15:01:24Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -44,6 +44,19 @@
         "pontos": 2680,
         "versao": 2,
         "dobro": true,
+        "hora": true
+      }
+    },
+    {
+      "nome": "Death_Master",
+      "pontos": 3135,
+      "avatar": "https://avatars.fastly.steamstatic.com/9526de75c1d2e29575cf045d16064ee5db8608d8_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "prata",
+        "cm": 396.6,
+        "pontos": 900,
+        "versao": 2,
         "hora": true
       }
     },
