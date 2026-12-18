@@ -4,12 +4,12 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-18T15:01:24Z",
+  "atualizado": "2026-12-18T19:43:55Z",
   "entradas": [
     {
       "nome": "Gabirutz",
       "pontos": 20835,
-      "avatar": "https://avatars.fastly.steamstatic.com/9c26e2311016064c4e183610eaebca10e6c0acf1_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/9c26e2311016064c4e183610eaebca10e6c0acf1_medium.jpg",
       "melhor": {
         "raridade": "celestial",
         "estrela": "ouro",
@@ -22,7 +22,7 @@
     {
       "nome": "Opi.pM",
       "pontos": 11248,
-      "avatar": "https://avatars.fastly.steamstatic.com/5ebd313a38bf19931e4d81b4cde0a72ea2347e73_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/5ebd313a38bf19931e4d81b4cde0a72ea2347e73_medium.jpg",
       "melhor": {
         "raridade": "lendario",
         "estrela": "ouro",
@@ -36,7 +36,7 @@
     {
       "nome": "Pato",
       "pontos": 6074,
-      "avatar": "https://avatars.fastly.steamstatic.com/34966e89066b62abe376472f73605b35d8bc1ec1_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/34966e89066b62abe376472f73605b35d8bc1ec1_medium.jpg",
       "melhor": {
         "raridade": "celestial",
         "estrela": "bronze",
@@ -49,8 +49,8 @@
     },
     {
       "nome": "Death_Master",
-      "pontos": 3135,
-      "avatar": "https://avatars.fastly.steamstatic.com/9526de75c1d2e29575cf045d16064ee5db8608d8_medium.jpg",
+      "pontos": 3675,
+      "avatar": "https://avatars.akamai.steamstatic.com/9526de75c1d2e29575cf045d16064ee5db8608d8_medium.jpg",
       "melhor": {
         "raridade": "celestial",
         "estrela": "prata",
@@ -63,7 +63,7 @@
     {
       "nome": "thiaguzaum",
       "pontos": 2300,
-      "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
       "melhor": {
         "raridade": "lendario",
         "estrela": "prata",
@@ -77,7 +77,7 @@
     {
       "nome": "Knoll",
       "pontos": 2000,
-      "avatar": "https://avatars.fastly.steamstatic.com/fb8ebed00de747d52994671150a6783d62bcda42_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/fb8ebed00de747d52994671150a6783d62bcda42_medium.jpg",
       "melhor": {
         "raridade": "lendario",
         "estrela": "platina",
@@ -90,7 +90,7 @@
     {
       "nome": "odilardepaula",
       "pontos": 400,
-      "avatar": "https://avatars.fastly.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "melhor": {
         "raridade": "lendario",
         "estrela": "bronze",
@@ -103,7 +103,7 @@
     {
       "nome": "Cyrus_The_ViruZ",
       "pontos": 4,
-      "avatar": "https://avatars.fastly.steamstatic.com/6a099467291deca218bc75c9e8bb0cf7a9eaa3af_medium.jpg",
+      "avatar": "https://avatars.akamai.steamstatic.com/6a099467291deca218bc75c9e8bb0cf7a9eaa3af_medium.jpg",
       "melhor": {
         "raridade": "incomum",
         "estrela": "bronze",
