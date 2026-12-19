@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-18T23:39:54Z",
+  "atualizado": "2026-12-19T10:43:32Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -62,7 +62,7 @@
     },
     {
       "nome": "thiaguzaum",
-      "pontos": 2300,
+      "pontos": 2850,
       "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
       "melhor": {
         "raridade": "lendario",
