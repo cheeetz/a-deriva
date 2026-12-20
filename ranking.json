@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-20T14:28:13Z",
+  "atualizado": "2026-12-20T22:27:23Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -34,6 +34,19 @@
       }
     },
     {
+      "nome": "thiaguzaum",
+      "pontos": 6340,
+      "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "ouro",
+        "cm": 445.6,
+        "pontos": 1350,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
       "nome": "Pato",
       "pontos": 6074,
       "avatar": "https://avatars.fastly.steamstatic.com/34966e89066b62abe376472f73605b35d8bc1ec1_medium.jpg",
@@ -48,16 +61,15 @@
       }
     },
     {
-      "nome": "thiaguzaum",
-      "pontos": 5070,
-      "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
+      "nome": "Dedos",
+      "pontos": 3900,
+      "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
       "melhor": {
-        "raridade": "lendario",
-        "estrela": "prata",
-        "cm": 178.5,
-        "pontos": 320,
+        "raridade": "celestial",
+        "estrela": "ouro",
+        "cm": 422.3,
+        "pontos": 900,
         "versao": 2,
-        "dobro": true,
         "hora": true
       }
     },
@@ -69,19 +81,6 @@
         "raridade": "celestial",
         "estrela": "prata",
         "cm": 396.6,
-        "pontos": 900,
-        "versao": 2,
-        "hora": true
-      }
-    },
-    {
-      "nome": "Dedos",
-      "pontos": 2920,
-      "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
-      "melhor": {
-        "raridade": "celestial",
-        "estrela": "ouro",
-        "cm": 422.3,
         "pontos": 900,
         "versao": 2,
         "hora": true
