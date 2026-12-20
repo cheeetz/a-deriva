@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-20T08:01:06Z",
+  "atualizado": "2026-12-20T14:28:13Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -88,6 +88,19 @@
       }
     },
     {
+      "nome": "g1ozera",
+      "pontos": 2135,
+      "avatar": "https://avatars.fastly.steamstatic.com/6f5d4bb5cd631af8fb003b678ba86a6551717753_medium.jpg",
+      "melhor": {
+        "raridade": "lendario",
+        "estrela": "ouro",
+        "cm": 216.9,
+        "pontos": 360,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
       "nome": "Knoll",
       "pontos": 2000,
       "avatar": "https://avatars.fastly.steamstatic.com/fb8ebed00de747d52994671150a6783d62bcda42_medium.jpg",
@@ -96,19 +109,6 @@
         "estrela": "platina",
         "cm": 148.7,
         "pontos": 400,
-        "versao": 2,
-        "hora": true
-      }
-    },
-    {
-      "nome": "g1ozera",
-      "pontos": 1775,
-      "avatar": "https://avatars.fastly.steamstatic.com/6f5d4bb5cd631af8fb003b678ba86a6551717753_medium.jpg",
-      "melhor": {
-        "raridade": "lendario",
-        "estrela": "ouro",
-        "cm": 216.9,
-        "pontos": 360,
         "versao": 2,
         "hora": true
       }
