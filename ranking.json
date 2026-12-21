@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-21T02:00:05Z",
+  "atualizado": "2026-12-21T08:49:00Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -34,6 +34,19 @@
       }
     },
     {
+      "nome": "Dedos",
+      "pontos": 6540,
+      "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "ouro",
+        "cm": 422.3,
+        "pontos": 900,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
       "nome": "thiaguzaum",
       "pontos": 6428,
       "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
@@ -42,19 +55,6 @@
         "estrela": "ouro",
         "cm": 445.6,
         "pontos": 1350,
-        "versao": 2,
-        "hora": true
-      }
-    },
-    {
-      "nome": "Dedos",
-      "pontos": 6245,
-      "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
-      "melhor": {
-        "raridade": "celestial",
-        "estrela": "ouro",
-        "cm": 422.3,
-        "pontos": 900,
         "versao": 2,
         "hora": true
       }
