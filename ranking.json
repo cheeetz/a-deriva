@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-22T16:42:10Z",
+  "atualizado": "2026-12-22T21:55:37Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -34,6 +34,20 @@
       }
     },
     {
+      "nome": "thiaguzaum",
+      "pontos": 12788,
+      "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "bronze",
+        "cm": 320.7,
+        "pontos": 4020,
+        "versao": 2,
+        "dobro": true,
+        "hora": true
+      }
+    },
+    {
       "nome": "Dedos",
       "pontos": 9405,
       "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
@@ -42,19 +56,6 @@
         "estrela": "ouro",
         "cm": 422.3,
         "pontos": 900,
-        "versao": 2,
-        "hora": true
-      }
-    },
-    {
-      "nome": "thiaguzaum",
-      "pontos": 6428,
-      "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
-      "melhor": {
-        "raridade": "celestial",
-        "estrela": "ouro",
-        "cm": 445.6,
-        "pontos": 1350,
         "versao": 2,
         "hora": true
       }
@@ -109,6 +110,20 @@
         "cm": 148.7,
         "pontos": 400,
         "versao": 2,
+        "hora": true
+      }
+    },
+    {
+      "nome": "GraVe",
+      "pontos": 1130,
+      "avatar": "https://avatars.fastly.steamstatic.com/a73955f5d746e6e266b5170c2eed3047928ff0b7_medium.jpg",
+      "melhor": {
+        "raridade": "epico",
+        "estrela": "ouro",
+        "cm": 114.8,
+        "pontos": 270,
+        "versao": 2,
+        "dobro": true,
         "hora": true
       }
     },
