@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-22T01:22:02Z",
+  "atualizado": "2026-12-22T08:49:20Z",
   "entradas": [
     {
       "nome": "Gabirutz",
@@ -35,7 +35,7 @@
     },
     {
       "nome": "Dedos",
-      "pontos": 7000,
+      "pontos": 9405,
       "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -88,7 +88,7 @@
     },
     {
       "nome": "gio",
-      "pontos": 2477,
+      "pontos": 3527,
       "avatar": "https://avatars.fastly.steamstatic.com/6f5d4bb5cd631af8fb003b678ba86a6551717753_medium.jpg",
       "melhor": {
         "raridade": "lendario",
