@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-24T17:15:00Z",
+  "atualizado": "2026-12-24T21:59:23Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
@@ -35,7 +35,7 @@
     },
     {
       "nome": "Dedos",
-      "pontos": 13500,
+      "pontos": 13840,
       "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -89,7 +89,7 @@
     },
     {
       "nome": "gvnn",
-      "pontos": 4727,
+      "pontos": 4817,
       "avatar": "https://avatars.fastly.steamstatic.com/95d8f1c00bbdc43e289e494f3dad027a6f930ac4_medium.jpg",
       "melhor": {
         "raridade": "lendario",
@@ -110,6 +110,20 @@
         "cm": 148.7,
         "pontos": 400,
         "versao": 2,
+        "hora": true
+      }
+    },
+    {
+      "nome": "Cyrus_The_ViruZ",
+      "pontos": 1496,
+      "avatar": "https://avatars.fastly.steamstatic.com/6a099467291deca218bc75c9e8bb0cf7a9eaa3af_medium.jpg",
+      "melhor": {
+        "raridade": "lendario",
+        "estrela": "prata",
+        "cm": 200.0,
+        "pontos": 320,
+        "versao": 2,
+        "dobro": true,
         "hora": true
       }
     },
@@ -149,19 +163,6 @@
         "estrela": "bronze",
         "cm": 55.5,
         "pontos": 30,
-        "versao": 2,
-        "hora": true
-      }
-    },
-    {
-      "nome": "Cyrus_The_ViruZ",
-      "pontos": 4,
-      "avatar": "https://avatars.fastly.steamstatic.com/6a099467291deca218bc75c9e8bb0cf7a9eaa3af_medium.jpg",
-      "melhor": {
-        "raridade": "incomum",
-        "estrela": "bronze",
-        "cm": 34.6,
-        "pontos": 4,
         "versao": 2,
         "hora": true
       }
