@@ -4,11 +4,11 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-25T02:31:03Z",
+  "atualizado": "2026-12-25T10:22:30Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
-      "pontos": 27633,
+      "pontos": 28548,
       "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -163,6 +163,19 @@
         "estrela": "bronze",
         "cm": 55.5,
         "pontos": 30,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
+      "nome": "DD.Pham",
+      "pontos": 2,
+      "avatar": "https://avatars.fastly.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
+      "melhor": {
+        "raridade": "comum",
+        "estrela": "bronze",
+        "cm": 20.4,
+        "pontos": 2,
         "versao": 2,
         "hora": true
       }
