@@ -4,11 +4,11 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-26T09:50:02Z",
+  "atualizado": "2026-12-26T16:18:27Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
-      "pontos": 36828,
+      "pontos": 37908,
       "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -29,6 +29,19 @@
         "estrela": "ouro",
         "cm": 618.4,
         "pontos": 2850,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
+      "nome": "Death_Master",
+      "pontos": 15510,
+      "avatar": "https://avatars.fastly.steamstatic.com/9526de75c1d2e29575cf045d16064ee5db8608d8_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "prata",
+        "cm": 141.3,
+        "pontos": 1530,
         "versao": 2,
         "hora": true
       }
@@ -57,19 +70,6 @@
         "pontos": 720,
         "versao": 2,
         "dobro": true,
-        "hora": true
-      }
-    },
-    {
-      "nome": "Death_Master",
-      "pontos": 13310,
-      "avatar": "https://avatars.fastly.steamstatic.com/9526de75c1d2e29575cf045d16064ee5db8608d8_medium.jpg",
-      "melhor": {
-        "raridade": "celestial",
-        "estrela": "prata",
-        "cm": 141.3,
-        "pontos": 1530,
-        "versao": 2,
         "hora": true
       }
     },
