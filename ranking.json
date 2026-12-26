@@ -4,11 +4,11 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-26T16:18:27Z",
+  "atualizado": "2026-12-26T20:50:11Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
-      "pontos": 37908,
+      "pontos": 38068,
       "avatar": "https://avatars.fastly.steamstatic.com/903d8d64bb1905172a5a303202c3a5f58557bf2e_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -35,7 +35,7 @@
     },
     {
       "nome": "Death_Master",
-      "pontos": 15510,
+      "pontos": 15640,
       "avatar": "https://avatars.fastly.steamstatic.com/9526de75c1d2e29575cf045d16064ee5db8608d8_medium.jpg",
       "melhor": {
         "raridade": "celestial",
