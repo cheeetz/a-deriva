@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-27T14:29:27Z",
+  "atualizado": "2026-12-27T19:41:58Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
@@ -47,6 +47,19 @@
       }
     },
     {
+      "nome": "'       Z111NH0",
+      "pontos": 15585,
+      "avatar": "https://avatars.fastly.steamstatic.com/d3eb39d70f297a4191bea908797cd7972a77ad86_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "prata",
+        "cm": 551.4,
+        "pontos": 2850,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
       "nome": "Dedos",
       "pontos": 13840,
       "avatar": "https://avatars.fastly.steamstatic.com/65d1e1bae29761eef9d71d3415fef80e45dd1a9d_medium.jpg",
@@ -70,19 +83,6 @@
         "pontos": 720,
         "versao": 2,
         "dobro": true,
-        "hora": true
-      }
-    },
-    {
-      "nome": "'       Z111NH0",
-      "pontos": 11760,
-      "avatar": "https://avatars.fastly.steamstatic.com/d3eb39d70f297a4191bea908797cd7972a77ad86_medium.jpg",
-      "melhor": {
-        "raridade": "celestial",
-        "estrela": "ouro",
-        "cm": 433.5,
-        "pontos": 1350,
-        "versao": 2,
         "hora": true
       }
     },
@@ -188,6 +188,19 @@
         "raridade": "comum",
         "estrela": "bronze",
         "cm": 20.4,
+        "pontos": 2,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
+      "nome": "xaster21",
+      "pontos": 2,
+      "avatar": "https://avatars.fastly.steamstatic.com/8442685651231b08503c282a75c5f324df2ae085_medium.jpg",
+      "melhor": {
+        "raridade": "comum",
+        "estrela": "bronze",
+        "cm": 15.0,
         "pontos": 2,
         "versao": 2,
         "hora": true
