@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-29T08:17:14Z",
+  "atualizado": "2026-12-29T17:11:54Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
@@ -35,7 +35,7 @@
     },
     {
       "nome": "'       Z111NH0",
-      "pontos": 18225,
+      "pontos": 18305,
       "avatar": "https://avatars.fastly.steamstatic.com/d3eb39d70f297a4191bea908797cd7972a77ad86_medium.jpg",
       "melhor": {
         "raridade": "celestial",
@@ -87,6 +87,20 @@
       }
     },
     {
+      "nome": "Cheetz",
+      "pontos": 9680,
+      "avatar": "https://avatars.fastly.steamstatic.com/85913603d94e4c9e52f1f05a36f0927fff1771e8_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "prata",
+        "cm": 559.5,
+        "pontos": 5360,
+        "versao": 2,
+        "dobro": true,
+        "hora": true
+      }
+    },
+    {
       "nome": "Pato",
       "pontos": 6074,
       "avatar": "https://avatars.fastly.steamstatic.com/34966e89066b62abe376472f73605b35d8bc1ec1_medium.jpg",
@@ -108,6 +122,19 @@
         "raridade": "lendario",
         "estrela": "ouro",
         "cm": 216.9,
+        "pontos": 360,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
+      "nome": "♣ ANA∙RIBEIRO ♠",
+      "pontos": 2065,
+      "avatar": "https://avatars.fastly.steamstatic.com/44b65fa70c3df3819aa00d7b9cb13a40ac7cc2dc_medium.jpg",
+      "melhor": {
+        "raridade": "lendario",
+        "estrela": "ouro",
+        "cm": 225.6,
         "pontos": 360,
         "versao": 2,
         "hora": true
