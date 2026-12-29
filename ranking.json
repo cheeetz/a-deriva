@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-28T16:38:43Z",
+  "atualizado": "2026-12-29T01:04:07Z",
   "entradas": [
     {
       "nome": "thiaguzaum",
@@ -35,7 +35,7 @@
     },
     {
       "nome": "'       Z111NH0",
-      "pontos": 16835,
+      "pontos": 17995,
       "avatar": "https://avatars.akamai.steamstatic.com/d3eb39d70f297a4191bea908797cd7972a77ad86_medium.jpg",
       "melhor": {
         "raridade": "celestial",
