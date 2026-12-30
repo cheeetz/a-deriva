@@ -4,8 +4,22 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-29T22:41:42Z",
+  "atualizado": "2026-12-30T03:29:46Z",
   "entradas": [
+    {
+      "nome": "Cheetz",
+      "pontos": 71160,
+      "avatar": "https://avatars.akamai.steamstatic.com/85913603d94e4c9e52f1f05a36f0927fff1771e8_medium.jpg",
+      "melhor": {
+        "raridade": "celestial",
+        "estrela": "ouro",
+        "cm": 612.0,
+        "pontos": 8040,
+        "versao": 2,
+        "dobro": true,
+        "hora": true
+      }
+    },
     {
       "nome": "thiaguzaum",
       "pontos": 38598,
@@ -15,20 +29,6 @@
         "estrela": "bronze",
         "cm": 320.7,
         "pontos": 4020,
-        "versao": 2,
-        "dobro": true,
-        "hora": true
-      }
-    },
-    {
-      "nome": "Cheetz",
-      "pontos": 27960,
-      "avatar": "https://avatars.akamai.steamstatic.com/85913603d94e4c9e52f1f05a36f0927fff1771e8_medium.jpg",
-      "melhor": {
-        "raridade": "celestial",
-        "estrela": "ouro",
-        "cm": 612.0,
-        "pontos": 8040,
         "versao": 2,
         "dobro": true,
         "hora": true
@@ -168,6 +168,19 @@
       }
     },
     {
+      "nome": "Mits",
+      "pontos": 1146,
+      "avatar": "https://avatars.akamai.steamstatic.com/b7fbf78e6d2abb73de19ff818cf221d1264cca7f_medium.jpg",
+      "melhor": {
+        "raridade": "lendario",
+        "estrela": "platina",
+        "cm": 229.4,
+        "pontos": 400,
+        "versao": 2,
+        "hora": true
+      }
+    },
+    {
       "nome": "GraVe",
       "pontos": 1130,
       "avatar": "https://avatars.akamai.steamstatic.com/a73955f5d746e6e266b5170c2eed3047928ff0b7_medium.jpg",
@@ -178,19 +191,6 @@
         "pontos": 270,
         "versao": 2,
         "dobro": true,
-        "hora": true
-      }
-    },
-    {
-      "nome": "Mits",
-      "pontos": 1100,
-      "avatar": "https://avatars.akamai.steamstatic.com/b7fbf78e6d2abb73de19ff818cf221d1264cca7f_medium.jpg",
-      "melhor": {
-        "raridade": "lendario",
-        "estrela": "platina",
-        "cm": 229.4,
-        "pontos": 400,
-        "versao": 2,
         "hora": true
       }
     },
