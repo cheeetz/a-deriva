@@ -29,9 +29,15 @@
       "edicao": 2,
       "mes": "2026-12",
       "celestial": "caveira"
+    },
+    {
+      "edicao": 3,
+      "mes": "2027-01",
+      "celestial": "kraken"
     }
   ],
   "desclassificados": [
-    "76561198872384528"
+    "76561198872384528",
+    "76561198119572113"
   ]
 }
