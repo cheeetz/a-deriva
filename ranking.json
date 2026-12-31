@@ -4,7 +4,7 @@
   "celestial": "caveira",
   "inicio": "2026-12-01T00:00:00Z",
   "fim": "2027-01-01T00:00:00Z",
-  "atualizado": "2026-12-30T11:49:13Z",
+  "atualizado": "2026-12-31T01:00:14Z",
   "entradas": [
     {
       "nome": "Cheetz",
@@ -249,6 +249,20 @@
       }
     },
     {
+      "nome": "CapHO2",
+      "pontos": 136,
+      "avatar": "https://avatars.fastly.steamstatic.com/65f3c540278d3051fa5aa5d620265b01292ce2c7_medium.jpg",
+      "melhor": {
+        "raridade": "incomum",
+        "estrela": "prata",
+        "cm": 75.7,
+        "pontos": 24,
+        "versao": 2,
+        "dobro": true,
+        "hora": true
+      }
+    },
+    {
       "nome": "Warlord",
       "pontos": 4,
       "avatar": "https://avatars.fastly.steamstatic.com/d794ffb3f4286c95c4e3cf17db6159cee73dfeed_medium.jpg",
@@ -259,6 +273,19 @@
         "pontos": 4,
         "versao": 2,
         "dobro": true,
+        "hora": true
+      }
+    },
+    {
+      "nome": "foligstheus",
+      "pontos": 2,
+      "avatar": "https://avatars.fastly.steamstatic.com/148ff422f2245ab66abfeabf3f7506861d6b703b_medium.jpg",
+      "melhor": {
+        "raridade": "comum",
+        "estrela": "bronze",
+        "cm": 15.1,
+        "pontos": 2,
+        "versao": 2,
         "hora": true
       }
     },
